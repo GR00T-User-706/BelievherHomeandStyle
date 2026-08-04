@@ -1,35 +1,47 @@
 # Design System
 
-## Confirmed creative direction
+## Confirmed direction
 
-The website should express modern maximalism with a sophisticated but playful character. It should use rich color, pattern, and Art Deco influence to create the feeling of an editorial design publication. The result should feel expressive, artistic, and distinctive.
+- Modern maximalism
+- Rich color
+- Pattern
+- Art Deco influence
+- Sophisticated but playful
+- Editorial feel
+- Not neutral minimalism
+- Not generic thrift-store design
+- Not a generic template look
 
-The design should not resemble neutral minimalism, generic thrift-store branding, or a standard online shop.
+No current implementation detail should be treated as a final styling decision unless Erin or the confirmed brand documentation approves it.
 
-## Confirmed experience requirements
+## Color palette
 
-- Use accessible semantic HTML.
-- Preserve responsive mobile behavior.
-- Keep content separate from presentation where practical.
+TODO: Erin must confirm the final colors and usage rules.
 
-## Current implementation facts
+## Typography
 
-- The site has a responsive navigation pattern with a mobile menu toggle.
-- The current page includes a full-width hero media region and editorial section scaffolding.
-- The current stylesheet uses CSS custom properties for colors, typography, layout width, spacing, and transitions.
-- The current implementation supports reduced-motion preferences.
+TODO: Erin must confirm typefaces, weights, scale, and hierarchy.
 
-Current implementation details are not automatically approved brand standards.
+## Spacing
 
-## TODO
+TODO: Confirm spacing, grid, container, and breakpoint standards.
 
-- TODO: Approve the color palette and usage rules.
-- TODO: Approve typography, font files or services, type scale, and typographic hierarchy.
-- TODO: Approve the logo assets, variants, clear space, minimum size, and placement rules.
-- TODO: Approve photography and art-direction guidance, including the real hero image.
-- TODO: Define approved patterns, textures, borders, ornament, and Art Deco motifs.
-- TODO: Define spacing, grid, breakpoint, and container standards.
-- TODO: Define interaction states for links, buttons, navigation, forms, and motion.
-- TODO: Define reusable component specifications after the approved prototype is reviewed.
-- TODO: Confirm accessibility targets and testing requirements.
+## Buttons
 
+TODO: Confirm button styles, variants, labels, and interaction states.
+
+## Navigation
+
+TODO: Confirm the final header and navigation treatment while preserving accessibility and responsive behavior.
+
+## Image treatment
+
+TODO: Confirm photography, cropping, sizing, borders, and other image presentation rules.
+
+## Section backgrounds
+
+TODO: Confirm colors, patterns, textures, and transitions between homepage sections.
+
+## Mobile behavior
+
+TODO: Confirm mobile layout details while preserving the existing responsive and accessible behavior.

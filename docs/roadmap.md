@@ -1,19 +1,44 @@
 # Roadmap
 
-## Next priorities
+## Phase 1: Foundation
 
-1. Confirm the site opens correctly in Live Preview.
-2. Add the real hero image.
-3. Review the current Codex-generated homepage against the approved prototype.
-4. Create a content data structure suitable for future CMS editing.
-5. Publish a private or temporary preview through Netlify.
-6. Add Decap CMS for Erin.
-7. Connect the custom domain only after the site is reviewed.
+Status: nearly complete
 
-## TODO
+- Complete structure
+- Connect assets
+- Establish documentation
+- Confirm local preview
 
-- TODO: Assign owners and target dates.
-- TODO: Define acceptance criteria for each priority.
-- TODO: Record the approved prototype location.
-- TODO: Decide how the private or temporary Netlify preview will be protected or shared.
-- TODO: Confirm the custom domain and DNS ownership before the final connection step.
+## Phase 2: Visual Direction
+
+- Erin reviews current prototype
+- Confirm color system
+- Confirm typography
+- Confirm header layout
+- Confirm hero treatment
+- Confirm section backgrounds
+- Confirm image style
+- Build one section at a time
+
+## Phase 3: Content
+
+- Final homepage copy
+- Services content
+- Collection structure
+- Philosophy content
+- Donation content
+- Contact information
+
+## Phase 4: Editing System
+
+- Create simple content files or CMS
+- Allow Erin to update text, images, inventory, prices, and links without editing code
+
+## Phase 5: Launch
+
+- Accessibility review
+- Mobile review
+- Performance review
+- Publish temporary preview
+- Connect custom domain
+

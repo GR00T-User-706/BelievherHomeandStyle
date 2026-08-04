@@ -47,7 +47,7 @@ Homepage content may cover these confirmed business areas without adding unappro
 | Section | Confirmed content | TODO |
 | --- | --- | --- |
 | Header and navigation | Navigation labels and order | TODO: Confirm link destinations and whether any item will eventually be a separate page. |
-| Hero image | A hero image is part of the structure; the headline and supporting copy are approved | TODO: Add the real hero image and approved alternative text. TODO: Confirm any call to action. |
+| Hero image | `Believher_Home_BG.png` is the approved hero image; the headline and supporting copy are approved | TODO: Confirm any call to action. |
 | Intro statement | Confirmed supporting copy is available | TODO: Confirm whether the supporting copy belongs here or in the hero. |
 | Home / Style / Curation pillars | Pillar names are confirmed | TODO: Approve copy and imagery for each pillar. |
 | Philosophy statement | Section is confirmed | TODO: Approve philosophy copy. |
@@ -65,4 +65,3 @@ Content should be structured so approved text, images, links, services, collecti
 - TODO: Define required and optional fields.
 - TODO: Define image sizes, formats, focal-point handling, and alternative-text requirements.
 - TODO: Define collection item status and ordering rules.
-

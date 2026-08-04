@@ -23,9 +23,20 @@
 
 ## Workflow
 
+- Read the project documentation before making changes.
+- Do not invent requirements.
+- Make one focused change at a time.
+- Do not modify unrelated files.
+- Preserve accessibility and mobile behavior.
+- Update `CHANGELOG.md` after meaningful changes.
+- Update `docs/decisions.md` when a permanent decision is made.
+- Use clear commit messages.
+- Never replace approved image files without confirmation.
+- Never add dependencies without approval.
+- Never redesign the site based on generic templates.
+- Ask for clarification when visual direction is unknown.
 - Every major change should be committed through GitHub Desktop.
 - Review changes in Live Preview before treating them as complete.
 - Do not connect the custom domain until the site has been reviewed.
-- TODO: Define what qualifies as a major change and the preferred commit-message format.
+- TODO: Define what qualifies as a major change.
 - TODO: Define the review and approval process for content and design changes.
-
