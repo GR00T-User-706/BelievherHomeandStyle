@@ -1,6 +1,14 @@
 document.addEventListener("DOMContentLoaded", () => {
   const navToggle = document.querySelector(".nav-toggle");
   const navigation = document.querySelector(".primary-navigation");
+  const siteHeader = document.querySelector(".site-header");
+
+  const updateHeaderState = () => {
+    siteHeader?.classList.toggle("is-scrolled", window.scrollY > 12);
+  };
+
+  updateHeaderState();
+  window.addEventListener("scroll", updateHeaderState, { passive: true });
 
   if (navToggle && navigation) {
     navToggle.addEventListener("click", () => {
